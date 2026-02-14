@@ -1,0 +1,169 @@
+{
+    "categories": {
+        "Images": [
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".gif",
+            ".bmp",
+            ".svg",
+            ".webp",
+            ".tiff",
+            ".tif",
+            ".ico",
+            ".heic",
+            ".heif",
+            ".raw",
+            ".psd"
+        ],
+        "Documents": [
+            ".pdf",
+            ".doc",
+            ".docx",
+            ".txt",
+            ".rtf",
+            ".odt",
+            ".xls",
+            ".xlsx",
+            ".ppt",
+            ".pptx",
+            ".csv",
+            ".tex",
+            ".epub",
+            ".pages"
+        ],
+        "Videos": [
+            ".mp4",
+            ".avi",
+            ".mkv",
+            ".mov",
+            ".wmv",
+            ".flv",
+            ".webm",
+            ".m4v",
+            ".mpg",
+            ".mpeg",
+            ".3gp",
+            ".vob"
+        ],
+        "Music": [
+            ".mp3",
+            ".wav",
+            ".flac",
+            ".aac",
+            ".ogg",
+            ".wma",
+            ".m4a",
+            ".opus",
+            ".aiff",
+            ".mid",
+            ".midi"
+        ],
+        "Archives": [
+            ".zip",
+            ".rar",
+            ".7z",
+            ".tar",
+            ".gz",
+            ".bz2",
+            ".xz",
+            ".iso",
+            ".cab",
+            ".tgz"
+        ],
+        "Code": [
+            ".py",
+            ".js",
+            ".ts",
+            ".html",
+            ".css",
+            ".java",
+            ".cpp",
+            ".c",
+            ".h",
+            ".cs",
+            ".php",
+            ".rb",
+            ".go",
+            ".rs",
+            ".swift",
+            ".kt",
+            ".lua",
+            ".r",
+            ".sql",
+            ".json",
+            ".xml",
+            ".yaml",
+            ".yml",
+            ".toml",
+            ".ini",
+            ".cfg",
+            ".sh",
+            ".bat",
+            ".ps1"
+        ],
+        "Executables": [
+            ".exe",
+            ".msi",
+            ".app",
+            ".dmg",
+            ".deb",
+            ".rpm",
+            ".apk",
+            ".bin",
+            ".run"
+        ],
+        "Fonts": [
+            ".ttf",
+            ".otf",
+            ".woff",
+            ".woff2",
+            ".eot",
+            ".fon"
+        ],
+        "3D Models": [
+            ".obj",
+            ".fbx",
+            ".stl",
+            ".blend",
+            ".3ds",
+            ".dae",
+            ".glb",
+            ".gltf"
+        ],
+        "Design": [
+            ".ai",
+            ".sketch",
+            ".fig",
+            ".xd",
+            ".indd",
+            ".cdr"
+        ],
+        "Spreadsheets": [
+            ".ods",
+            ".numbers",
+            ".tsv"
+        ],
+        "Databases": [
+            ".db",
+            ".sqlite",
+            ".sqlite3",
+            ".mdb",
+            ".accdb"
+        ],
+        "Disk Images": [
+            ".img",
+            ".vmdk",
+            ".vhd",
+            ".vdi"
+        ],
+        "Torrents": [
+            ".torrent"
+        ]
+    },
+    "watch_folder": "",
+    "sort_unknown": true,
+    "unknown_folder": "Other",
+    "tutorial_shown": true,
+    "deep_sort": true
+}
